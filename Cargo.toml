@@ -54,7 +54,7 @@ walkdir = "2"
 chrono = { version = "0.4", features = ["serde"] }
 anyhow = "1"
 thiserror = "2"
-geo = "0.33.1"
+geo = "0.34.0"
 
 [[bin]]
 name = "cp-hash"
